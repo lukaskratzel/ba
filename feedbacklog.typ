@@ -79,6 +79,6 @@
 )
 
 #feedback(
-  feedback: "(THis is about future ideas)Is this deterministic data provided by the instructors?",
+  feedback: "(This is about future ideas) Is this deterministic data provided by the instructors?",
   response: "No, the data is taken directly from Artemis, without any manual intervention from the instructors.",
 )
