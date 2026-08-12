@@ -14,33 +14,23 @@
 )
 
 #feedback(
-  feedback: "Since the attention span of the audience is rather short, try getting to the problem as fast as possible. Several slides in the presentation display redundant or repetitive information and could be deleted",
-  response: "To  get  to  the  problem  earlier  in  the  presentation  as  well  as  to  present  only relevant  information,  some  of  the  slides  are  removed  (Agenda)  and  some  of  them  are  merged (Context, Motivation and Objectives), therefore the “Problem” slide is now at slide 4.",
-)
-
-#feedback(
-  feedback: "The structure of the presentation is rather unique; it would be great if you could help the audience to follow it easier.",
-  response: "To help the audience to follow the presentation easier, a progress-bar was added at the bottom of the slides to show the milestones of the presentation and highlight the one that indicates the current slide.",
-)
-
-#feedback(
   feedback: "Is the resource pool, as the main contribution, independent of the programming exercise language?",
-  response: "Yes, the resource pool is completely independent of the exercises.",
+  response: "Yes, the resource pool is not directly tied to specific programming exercises.",
 )
 
 #feedback(
   feedback: "The pool does not load the JDK etc., since prebuilt IDE images are used instead. However, the pool still thinks of images differently, so isn't there a dependency after all?",
-  response: "There is a dependency in that sense, as raised by Prof. Krusche.",
+  response: "There is a dependency on images for a specific language, but those images are shared by many programming exercises.",
 )
 
 #feedback(
   feedback: "Was the benchmark done with only one specific blueprint?",
-  response: "Yes, the benchmark was only done with one version/language configuration.",
+  response: "Yes, the benchmark was only done with one language configuration, Java 17 to be specific.",
 )
 
 #feedback(
   feedback: "Can you explain how the resource pooling works? What happens if there are many different configurations?",
-  response: "Prewarming happens separately, so there is a pool for each version. Different versions are unrelated to each other in that sense.",
+  response: "Prewarming happens separately per language image, so there is a pool for each image. Different pools are unrelated to each other.",
 )
 
 #feedback(
@@ -59,8 +49,8 @@
 )
 
 #feedback(
-  feedback: "How many resources does one session contain?",
-  response: "0 CPU and a small amount of RAM.",
+  feedback: "How many resources does one session need?",
+  response: "About 0.0006 of CPU and 265 MiB of RAM.",
 )
 
 #feedback(
@@ -74,11 +64,11 @@
 )
 
 #feedback(
-  feedback: "(This is about future ideas) How exactly do you determine how many resources you want to provision?",
-  response: "Deterministic data is used first, such as exam schedules, since there is no problem having too many resources. These simple signals are taken into account first.",
+  feedback: "(About future ideas) How exactly do you determine how many resources you want to provision?",
+  response: "Deterministic data is used first, such as exam schedules, since there is no problem having too many resources. As a further optimization, one could look into more advanced machine learning models to predict demand.",
 )
 
 #feedback(
-  feedback: "(This is about future ideas) Is this deterministic data provided by the instructors?",
-  response: "No, the data is taken directly from Artemis, without any manual intervention from the instructors.",
+  feedback: "(About future ideas) Is this deterministic data provided by the instructors?",
+  response: "No, the data is taken directly from Artemis, without any manual intervention from the instructors. The predictive scaling should function without human intervention.",
 )
